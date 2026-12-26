@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Luxferous",
+  "name": "Luxferous Productions",
   "icons": [
     {
       "src": "favicon.ico",
@@ -9,12 +9,12 @@
     },
     {
       "src": "lp.png",
-      "type": "image/ppg",
+      "type": "image/png",
       "sizes": "108x150"
     }
   ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#0d0c0e",
+  "background_color": "#0d0c0e"
 }
